@@ -56,6 +56,8 @@ alias pseint="/opt/pseint/./pseint"
 alias termusica='termusic'
 alias sail='./vendor/bin/sail'
 alias monitor='xrandr --output eDP-1 --mode 1920x1080 --output DP-2-3 --mode 1024x768 --rate 60.00 --right-of eDP-1'
+alias gemini='agy'
+
 
 # Aliases Cloud Drives
 alias googledrive="rclone mount googledrive: ~/Documents/CloudDrive/googledrive/"
